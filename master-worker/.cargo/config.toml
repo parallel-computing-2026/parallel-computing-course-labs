@@ -1,0 +1,5 @@
+[env]
+CFLAGS_x86_64_pc_windows_gnu = "-Wno-error=incompatible-pointer-types"
+
+[target.x86_64-pc-windows-gnu]
+rustflags = ["-C", "link-arg=-ladvapi32"]
